@@ -2,6 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/../../Gema_Java26_27/Gema_Java26_27.iml" filepath="$PROJECT_DIR$/../../Gema_Java26_27/Gema_Java26_27.iml" />
       <module fileurl="file://$PROJECT_DIR$/Unidad_7-POO.iml" filepath="$PROJECT_DIR$/Unidad_7-POO.iml" />
     </modules>
   </component>
