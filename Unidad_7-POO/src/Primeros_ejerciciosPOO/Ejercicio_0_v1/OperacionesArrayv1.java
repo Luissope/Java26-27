@@ -2,11 +2,7 @@ package Primeros_ejerciciosPOO.Ejercicio_0_v1;
 
 import java.util.Random;
 
-public class OperacionesArray {
-
-//    public static int[] CrearArray(int longitud){
-//        return new int[longitud];
-//    }
+public class OperacionesArrayv1 {
 
     private int [] array; // Esto es un atributo
 

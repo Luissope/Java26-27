@@ -9,7 +9,7 @@ public class Tester {
         System.out.print("Dime la longitud del array: ");
         int longitud = leer.nextInt();
 
-        OperacionesArray test = new OperacionesArray();
+        OperacionesArrayv1 test = new OperacionesArrayv1();
 
         test.TamañoArray(longitud);
 
