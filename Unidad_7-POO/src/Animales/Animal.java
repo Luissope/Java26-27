@@ -21,7 +21,9 @@ public class Animal {
     }
 
     //setter-deberes
-    public void setNombre(String NuevoNombre){this.nombre=NuevoNombre;}
+    public void setNombre(String NuevoNombre){
+        this.nombre=NuevoNombre;
+    }
     public void setTipo(String NuevoTipo){this.tipo=NuevoTipo;}
 //    public void setFechaNacimiento(Fecha NuevaFecha){
 //        if (fechaNacimiento.getAnyo()>2020){
