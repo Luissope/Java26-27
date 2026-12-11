@@ -40,5 +40,23 @@ public class Triangulo {
         this.LadoDobleIzquierdo=NuevoLadoDobleIzquierdo;
     }
 
+    public double PerimetroTriangulo(){
+        return LadoSuelo+LadoIzquierdo+LadoDobleIzquierdo;
+    }
+    public double PerimetroTriangula(double LadoSuelo, double LadoIzquierdo, double LadoDobleIzquierdo){
+        return LadoSuelo+LadoIzquierdo+LadoDobleIzquierdo;
+    }
+
+    public void AreaTriangulo(){
+        double d = (LadoSuelo + LadoIzquierdo + LadoDobleIzquierdo) / 2;
+        double area = Math.sqrt(d * (d - LadoSuelo) * (d - LadoIzquierdo) * (d - LadoDobleIzquierdo));
+        System.out.println("El área del triángulo es: "+area);
+    }
+    public void AreaTriangula(double LadoSuelo, double LadoIzquierdo, double LadoDobleIzquierdo){
+        double d = (LadoSuelo + LadoIzquierdo + LadoDobleIzquierdo) / 2;
+        double area = Math.sqrt(d * (d - LadoSuelo) * (d - LadoIzquierdo) * (d - LadoDobleIzquierdo));
+        System.out.println("El área del triángulo es: "+area);
+    }
+
 }
 

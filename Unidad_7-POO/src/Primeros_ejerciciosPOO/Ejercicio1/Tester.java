@@ -35,9 +35,9 @@ public class Tester {
         System.out.println();
         System.out.println("Setter:");
 
-        triangulo.setLadoSuelo(111);
-        triangulo.setLadoIzquierdo(10);
-        triangulo.setLadoDobleIzquierdo(1001);
+        triangulo.setLadoSuelo(20);
+        triangulo.setLadoIzquierdo(40);
+        triangulo.setLadoDobleIzquierdo(40);
         System.out.println(triangulo.getLadoSuelo());
         System.out.println(triangulo.getLadoIzquierdo());
         System.out.println(triangulo.getLadoDobleIzquierdo());
@@ -51,6 +51,15 @@ public class Tester {
         System.out.println(triangula.getLadoIzquierdo());
         System.out.println(triangula.getLadoDobleIzquierdo());
 
+        System.out.println();
+
+        System.out.println("Perímetro del triángulo: "+triangulo.PerimetroTriangulo());
+        System.out.println("Perímetro del triángulo: "+triangula.PerimetroTriangula(a, b, c));
+
+        System.out.println();
+
+        triangulo.AreaTriangulo();
+        triangula.AreaTriangula(a, b, c);
 
     }
 }
