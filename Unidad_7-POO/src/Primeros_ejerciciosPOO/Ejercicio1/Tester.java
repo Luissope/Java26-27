@@ -33,7 +33,7 @@ public class Tester {
         System.out.println(triangula.getLadoDobleIzquierdo());
 
         System.out.println();
-        System.out.println("Setter:");
+        System.out.println("Setter: ");
 
         triangulo.setLadoSuelo(20);
         triangulo.setLadoIzquierdo(40);
